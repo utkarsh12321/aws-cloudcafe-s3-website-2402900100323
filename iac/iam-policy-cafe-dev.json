@@ -7,7 +7,7 @@
       "Action": [
         "s3:ListBucket"
       ],
-      "Resource": "arn:aws:s3:::cloudcafe-site-REPLACE-WITH-ROLLNO"
+      "Resource": "arn:aws:s3:::cloudcafe-site-2402900100323"
     },
     {
       "Sid": "ManageWebsiteObjectsOnly",
@@ -17,7 +17,7 @@
         "s3:PutObject",
         "s3:DeleteObject"
       ],
-      "Resource": "arn:aws:s3:::cloudcafe-site-REPLACE-WITH-ROLLNO/*"
+      "Resource": "arn:aws:s3:::cloudcafe-site-2402900100323/*"
     }
   ]
 }
